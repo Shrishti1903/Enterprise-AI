@@ -143,31 +143,6 @@ export default function OverviewDashboard({ onNavigate, health }) {
           </div>
         </section>
       </div>
-
-      {/* Architecture Isolation & Honesty Notice */}
-      <section className="card" style={{ marginTop: '1.25rem' }}>
-        <h3 className="section-heading">Platform Isolation &amp; Operational Boundaries</h3>
-        <div className="grid-3">
-          <div className="info-tile">
-            <span className="tile-label">Independent Workflows</span>
-            <span className="tile-value text-sm">
-              Each agent uses its own tools, prompts, schemas, and API routes (`/api/expense/*` and `/api/it/*`).
-            </span>
-          </div>
-          <div className="info-tile">
-            <span className="tile-label">Separated Data Stores</span>
-            <span className="tile-value text-sm">
-              Expense receipts live in `expenses.db`; Veridian IT policies and tickets are isolated from Expense data.
-            </span>
-          </div>
-          <div className="info-tile">
-            <span className="tile-label">Simulated / Prototype Actions</span>
-            <span className="tile-value text-sm">
-              Expense recommendations never execute real payouts; IT tickets (`TKT-*`) are prototype records with no live ITSM/SMTP link.
-            </span>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
